@@ -1,0 +1,28 @@
+version: "1.0.0"
+display_name: "临时办公区建造招投标商机"
+display_name_en: "Temporary Office Area Construction Tender Opportunities"
+short_description: "临时办公区建造招中标首页快查，区分施工供装与租赁，按需核验界面，半年分析披露样本"
+description: "检索临时办公区、临建办公用房与项目部驻地建造招中标线索，区分施工、板房供装、租赁装拆及总包内含。默认近30天第1页，按需核验基础、房屋搭建、机电配套、验收与拆除恢复；分析默认近6个月，披露样本和金额口径，不把办公需求当独立发包或可投资格。"
+default_prompt: "使用 $temporary-office-area-construction-tender 查询临时办公区建造招中标，默认全国近30天第1页，区分施工、供装与租赁；按需核验范围及配套界面，分析默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天临时办公区建造招投标商机，先展示第1页，区分建造施工、板房供装、房源租赁及总包内含，列出匹配依据和待核验项。"
+- "核验我提供的临时办公区建造公告，整理基础、房屋搭建、机电配套及拆除恢复界面，区分办公与生活区，不补造面积、工程量、资质或审批状态。"
+- "分析临时办公区建造招中标情况，未指定时间时默认近6个月，区分施工、供装及租赁装拆，说明样本覆盖、主体与金额口径，再考虑是否扩展历史范围。"
+examples_en:
+- "Find temporary office area construction tenders and awards in Jiangsu from the\
+  \ past 30 days, starting with page one and distinguishing construction, prefab supply\
+  \ and installation, premises rental and general-contract scope, with evidence and\
+  \ unverified items."
+- "Check my temporary office area construction notice for foundations, building assembly,\
+  \ utilities, removal and restoration interfaces; distinguish offices from accommodation\
+  \ without inventing areas, quantities, qualifications or approval status."
+- "Analyze temporary office area construction tenders and awards, defaulting to the\
+  \ past six calendar months when unspecified, separating works, supply and installation,\
+  \ and rental with assembly, and disclosing sample, entity and amount limitations\
+  \ before offering a longer period."
+interface:
+  display_name: "临时办公区建造招投标商机"
+  short_description: "临时办公区建造招中标首页快查，区分施工供装与租赁，按需核验界面，半年分析披露样本"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $temporary-office-area-construction-tender 查询临时办公区建造招中标，默认全国近30天第1页，区分施工、供装与租赁；按需核验范围及配套界面，分析默认近6个月并说明样本限制。"
